@@ -13,55 +13,68 @@
 <meta name="theme-color" content="#2a3bc4">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E🧠%3C/text%3E%3C/svg%3E">
 <style>
-:root{--bg:#f2f6f3;--ink:#14201c;--mute:#53625b;--rule:#cfdad3;--acc:#2a3bc4;--acc-ink:#fff}
-@media (prefers-color-scheme:dark){:root{--bg:#0e1513;--ink:#e7efe9;--mute:#9fb0a7;--rule:#25322d;--acc:#9aabff;--acc-ink:#0e1513}}
-html{color-scheme:light dark;scroll-behavior:smooth}
+:root{--bg:#f2f6f3;--card:#fff;--ink:#14201c;--mute:#53625b;--rule:#d5dfd9;--acc:#2a3bc4;--acc-ink:#fff;--chip:#e6e9fb;--chip-ink:#2230a8}
+@media (prefers-color-scheme:dark){:root{--bg:#0e1513;--card:#141d1a;--ink:#e7efe9;--mute:#9fb0a7;--rule:#26332e;--acc:#9aabff;--acc-ink:#0e1513;--chip:#1e2745;--chip-ink:#c5cfff}}
+html{color-scheme:light dark;scroll-padding-top:4rem}
+@media (prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}
 *{box-sizing:border-box}
 body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,"Helvetica Neue",sans-serif}
-.wrap{max-width:46rem;margin:0 auto;padding:0 1.25rem}
+.wrap{max-width:56rem;margin:0 auto;padding:0 1.5rem}
 a{color:var(--acc);text-underline-offset:.2em}
-a:focus-visible{outline:2px solid var(--acc);outline-offset:3px;border-radius:2px}
-nav{display:flex;flex-wrap:wrap;gap:1.25rem;padding:1.25rem 0;font-size:.95rem}
+a:focus-visible{outline:2px solid var(--acc);outline-offset:3px;border-radius:3px}
+nav{position:sticky;top:0;z-index:5;display:flex;align-items:center;flex-wrap:wrap;gap:.25rem 1.4rem;padding:.9rem 0;background:var(--bg);border-bottom:1px solid var(--rule);font-size:.95rem}
 nav a{color:var(--mute);text-decoration:none}
 nav a:hover{color:var(--ink)}
-.hero{padding:3rem 0 2.75rem}
-.status{display:inline-block;margin:0 0 1.5rem;padding:.2rem .8rem;border:1px solid var(--acc);border-radius:99px;color:var(--acc);font-size:.9rem}
+nav .brand{margin-right:auto;color:var(--ink);font-weight:700}
+.hero{padding:3.5rem 0 3rem}
+.status{display:inline-flex;align-items:center;gap:.55rem;margin:0 0 1.5rem;padding:.25rem .9rem;border:1px solid var(--rule);border-radius:99px;background:var(--card);font-size:.9rem}
+.status::before{content:"";width:.55rem;height:.55rem;border-radius:50%;background:#1f9d55}
 h1{margin:0 0 1rem;font-size:clamp(2.7rem,10vw,4.8rem);line-height:1;letter-spacing:-.04em;font-weight:800}
-.tag{max-width:34rem;margin:0 0 .5rem;font-size:1.3rem;line-height:1.35}
+.tag{max-width:36rem;margin:0 0 .5rem;font-size:1.3rem;line-height:1.35}
 .where{margin:0 0 1.5rem;color:var(--mute)}
 .links{display:flex;flex-wrap:wrap;gap:.6rem;margin:0 0 2rem;padding:0;list-style:none}
-.btn{display:inline-block;padding:.5rem 1rem;border:1px solid var(--rule);border-radius:6px;color:var(--ink);font-size:.95rem;text-decoration:none}
+.btn{display:inline-block;padding:.55rem 1.1rem;border:1px solid var(--rule);border-radius:8px;background:var(--card);color:var(--ink);font-size:.95rem;text-decoration:none}
 .btn:hover{border-color:var(--acc)}
 .btn.main{background:var(--acc);border-color:var(--acc);color:var(--acc-ink)}
-.intro{max-width:38rem;margin:0}
-section{padding:2.5rem 0;border-top:1px solid var(--rule)}
-h2{margin:0 0 1.5rem;font-size:1.9rem;line-height:1.15;letter-spacing:-.02em}
-h3{margin:2.25rem 0 1rem;color:var(--mute);font-size:1.05rem;font-weight:600}
-h2 + h3{margin-top:0}
-.proj{margin:0 0 1.75rem;padding:.1rem 0 .1rem 1.1rem;border-left:3px solid var(--acc)}
-.proj h4{margin:0 0 .15rem;font-size:1.2rem;line-height:1.3}
-.stack{margin:0 0 .6rem;color:var(--mute);font-size:.92rem}
-.proj p{margin:0 0 .6rem}
-.proj .more{margin:0;font-size:.95rem}
-.rows{margin:0;padding:0;list-style:none}
-.rows li{padding:.8rem 0;border-bottom:1px solid var(--rule)}
-.rows li:last-child{border-bottom:0}
-.rows b{display:block}
-.rows span{color:var(--mute);font-size:.92rem}
-.job{display:grid;grid-template-columns:9.5rem 1fr;gap:.25rem 1.5rem;margin:0 0 2rem}
-.when{margin:0;color:var(--mute);font-size:.92rem}
-.role{margin:0;font-size:1.1rem;font-weight:700;line-height:1.35}
-.org{margin:0 0 .5rem;color:var(--mute)}
+.btn.sm{padding:.3rem .85rem;font-size:.88rem;color:var(--acc)}
+.intro{max-width:40rem;margin:0;font-size:1.05rem}
+section{display:grid;grid-template-columns:10rem minmax(0,1fr);gap:0 2rem;padding:2.75rem 0;border-top:1px solid var(--rule)}
+h2{margin:.2rem 0 1rem;font-size:1.2rem;line-height:1.3}
+.body{min-width:0}
+h3{margin:2.5rem 0 1rem;color:var(--mute);font-size:.95rem;font-weight:600}
+.body>h3:first-child{margin-top:0}
+.proj{margin:0 0 1rem;padding:1.25rem 1.4rem;background:var(--card);border:1px solid var(--rule);border-radius:12px}
+.proj.feat{border-left:4px solid var(--acc)}
+.proj h4{margin:0 0 .6rem;font-size:1.2rem;line-height:1.3}
+.proj p{margin:0 0 .8rem}
+.proj p.note{margin:-.35rem 0 .75rem;color:var(--mute);font-size:.88rem}
+.proj .more{display:flex;flex-wrap:wrap;align-items:center;gap:.5rem .6rem;margin:1.1rem 0 0}
+.more span{color:var(--mute);font-size:.88rem}
+.chips{display:flex;flex-wrap:wrap;gap:.4rem;margin:0 0 .9rem;padding:0;list-style:none}
+.chips li{padding:.1rem .65rem;border-radius:99px;background:var(--chip);color:var(--chip-ink);font-size:.8rem;font-weight:600}
+.rows{margin:0 0 1rem;padding:.25rem 1.4rem;list-style:none;background:var(--card);border:1px solid var(--rule);border-radius:12px}
+.rows>li{padding:1rem 0;border-bottom:1px solid var(--rule)}
+.rows>li:last-child{border-bottom:0}
+.rows b{display:block;margin-bottom:.2rem}
+.rows b a{text-decoration:none}
+.rows b a:hover{text-decoration:underline}
+.rows .chips{margin:.65rem 0 0}
+.job{margin:0 0 1.75rem;padding-left:1.1rem;border-left:2px solid var(--rule)}
+.job:last-child{margin-bottom:0}
 .job p{margin:0}
+.job p.when{margin:0 0 .15rem;color:var(--mute);font-size:.88rem}
+.job p.role{font-size:1.1rem;font-weight:700;line-height:1.35}
+.job p.org{margin:0 0 .5rem;color:var(--mute)}
 .job ul{margin:0;padding-left:1.1rem}
 .job li{margin:0 0 .35rem}
-.skills{display:grid;grid-template-columns:9.5rem 1fr;gap:.6rem 1.5rem;margin:0}
-.skills dt{color:var(--mute)}
+.skills{display:grid;grid-template-columns:8.5rem minmax(0,1fr);gap:.9rem 1.5rem;margin:0}
+.skills dt{color:var(--mute);font-weight:600}
 .skills dd{margin:0}
 footer{padding:2rem 0 3rem;border-top:1px solid var(--rule);color:var(--mute);font-size:.92rem}
-@media (max-width:36rem){
-.job,.skills{grid-template-columns:1fr}
-.skills{gap:.1rem}
+@media (max-width:44rem){
+section{grid-template-columns:1fr}
+nav .brand{display:none}
+.skills{grid-template-columns:1fr;gap:.1rem}
 .skills dd{margin-bottom:.8rem}
 }
 </style>
@@ -69,6 +82,7 @@ footer{padding:2rem 0 3rem;border-top:1px solid var(--rule);color:var(--mute);fo
 <body>
 <div class="wrap">
 <nav aria-label="Sections">
+<a class="brand" href="#top">Faezeh Salehi</a>
 <a href="#education">Education</a>
 <a href="#experience">Experience</a>
 <a href="#projects">Projects</a>
@@ -76,7 +90,7 @@ footer{padding:2rem 0 3rem;border-top:1px solid var(--rule);color:var(--mute);fo
 <a href="#languages">Languages</a>
 </nav>
 
-<header class="hero">
+<header class="hero" id="top">
 <p class="status">Open to Werkstudent and HiWi roles, up to 20 h/week</p>
 <h1>Faezeh Salehi</h1>
 <p class="tag">M.Sc. student in Artificial Intelligence: machine learning, computer vision and data science.</p>
@@ -92,6 +106,7 @@ footer{padding:2rem 0 3rem;border-top:1px solid var(--rule);color:var(--mute);fo
 
 <section id="education">
 <h2>Education</h2>
+<div class="body">
 
 <div class="job">
 <p class="when">Oct 2026 – present</p>
@@ -106,13 +121,14 @@ footer{padding:2rem 0 3rem;border-top:1px solid var(--rule);color:var(--mute);fo
 <div>
 <p class="role">B.Sc. Computer Engineering</p>
 <p class="org">University of Isfahan, Iran</p>
-<p>Focus on machine learning, NLP, data mining and databases.</p>
+</div>
 </div>
 </div>
 </section>
 
 <section id="experience">
 <h2>Experience</h2>
+<div class="body">
 
 <div class="job">
 <p class="when">Sep 2025 – Nov 2026</p>
@@ -148,60 +164,65 @@ footer{padding:2rem 0 3rem;border-top:1px solid var(--rule);color:var(--mute);fo
 </ul>
 </div>
 </div>
+</div>
 </section>
 
 <section id="projects">
 <h2>Projects</h2>
+<div class="body">
 
 <h3>Computer vision and affective computing</h3>
 
-<article class="proj">
+<article class="proj feat">
 <h4>Personality Traits Recognition from Video</h4>
-<p class="stack">B.Sc. thesis, team of two. Python, PyTorch, Vision Transformer.</p>
+<p class="note">B.Sc. thesis, team of two</p>
+<ul class="chips"><li>Python</li><li>PyTorch</li><li>Vision Transformer</li></ul>
 <p>We adapted the S2D architecture (Chen et al., 2024), built for facial-expression recognition, to regress Big Five personality traits from short ChaLearn First Impressions videos by fusing video frames with facial landmarks. Our supervisor’s research group provided the pre-extracted frames and landmarks. I co-developed the data pipeline and model components, set up and debugged experiments, and contributed evaluation scripts, analysis and documentation.</p>
 <!-- TODO: fill in the numbers from project_report.pdf, then delete the hidden attribute -->
 <p hidden>Result: add the CCC and MAE from the project report.</p>
-<p class="more"><a href="https://github.com/faz-7/Personality-Traits-Recognition">My fork</a> and the <a href="https://github.com/atefeh-alimohammadi/Personality-Traits-Recognition">original repository</a>, built with Atefeh Alimohammadi.</p>
+<p class="more"><a class="btn sm" href="https://github.com/faz-7/Personality-Traits-Recognition">GitHub, my fork</a><a class="btn sm" href="https://github.com/atefeh-alimohammadi/Personality-Traits-Recognition">Original repository</a><span>Built with Atefeh Alimohammadi</span></p>
 </article>
 
 <article class="proj">
 <h4>Big Five Personality Prediction from Audio</h4>
-<p class="stack">Python, PyTorch, VGGish.</p>
+<ul class="chips"><li>Python</li><li>PyTorch</li><li>VGGish</li></ul>
 <p>Extracted audio from the ChaLearn First Impressions Tiny subset (100 clips), converted it to VGGish embeddings and trained a VGG-style network with a five-value sigmoid output. Evaluated with MAE, R², CCC and Pearson correlation, with a regression-to-the-mean check and SHAP for interpretability.</p>
 <!-- TODO: add your results, then delete the hidden attribute -->
 <p hidden>Result: add MAE and CCC from the notebook.</p>
-<p class="more"><a href="https://github.com/faz-7/VGG-Personality-Prediction">View on GitHub</a></p>
+<p class="more"><a class="btn sm" href="https://github.com/faz-7/VGG-Personality-Prediction">View on GitHub</a></p>
 </article>
 
 <h3>Data and backend engineering</h3>
 
 <article class="proj">
 <h4>Online Shop</h4>
-<p class="stack">Python 3.10, Django 4.1.</p>
+<ul class="chips"><li>Python 3.10</li><li>Django 4.1</li></ul>
 <!-- TODO: if this is your Maktab Sharif project, add DRF, PostgreSQL and MongoDB to the stack line -->
 <p>An e-commerce web app where customers browse the catalogue, collect products in a cart and place an order at checkout. The repository includes an ER diagram and a template-flow diagram next to the code.</p>
-<p class="more"><a href="https://github.com/faz-7/Online-Shop">View on GitHub</a></p>
+<p class="more"><a class="btn sm" href="https://github.com/faz-7/Online-Shop">View on GitHub</a></p>
 </article>
 
 <ul class="rows">
 <li><b><a href="https://github.com/faz-7/sql-lab-project">SQL lab project</a></b>
-Medical database for doctors, patients, prescriptions and medicines, with schema scripts and complex queries using filtering, grouping and subqueries, plus a small Django CRUD interface. <span>SQL, Django, SQLite.</span></li>
+Medical database for doctors, patients, prescriptions and medicines, with schema scripts and complex queries using filtering, grouping and subqueries, plus a small Django CRUD interface. <ul class="chips"><li>SQL</li><li>Django</li><li>SQLite</li></ul></li>
 </ul>
 
 <h3>NLP and recommender systems (course projects)</h3>
 
 <ul class="rows">
 <li><b><a href="https://github.com/faz-7/NLP-RNN-Sentiment-Analysis">Sentiment analysis with RNNs</a></b>
-Twitter sentiment classification on Sentiment140: text cleaning, lemmatization, pre-trained Word2Vec embeddings and a simple RNN. <span>Python, TensorFlow/Keras.</span></li>
+Twitter sentiment classification on Sentiment140: text cleaning, lemmatization, pre-trained Word2Vec embeddings and a simple RNN. <ul class="chips"><li>Python</li><li>TensorFlow/Keras</li></ul></li>
 <li><b><a href="https://github.com/faz-7/ML-Projects-Movie-Recommendation">Movie recommendation</a></b>
-Neural collaborative filtering with embedding layers on MovieLens 100K, evaluated with Recall@10. <span>Python, TensorFlow/Keras.</span></li>
+Neural collaborative filtering with embedding layers on MovieLens 100K, evaluated with Recall@10. <ul class="chips"><li>Python</li><li>TensorFlow/Keras</li></ul></li>
 <li><b>Persian next-word prediction and POS tagging</b>
-N-gram language models evaluated with perplexity, plus part-of-speech tagging for Persian text. <span>Python, Hazm, NLTK.</span></li>
+N-gram language models evaluated with perplexity, plus part-of-speech tagging for Persian text. <ul class="chips"><li>Python</li><li>Hazm</li><li>NLTK</li></ul></li>
 </ul>
+</div>
 </section>
 
 <section id="skills">
 <h2>Skills</h2>
+<div class="body">
 <dl class="skills">
 <dt>Programming</dt><dd>Python, C#, Java, C++, SQL, JavaScript</dd>
 <dt>Machine learning</dt><dd>Deep learning, computer vision and NLP with PyTorch, TensorFlow/Keras, OpenCV and YOLOv5</dd>
@@ -209,14 +230,17 @@ N-gram language models evaluated with perplexity, plus part-of-speech tagging fo
 <dt>Optimization</dt><dd>GAMS</dd>
 <dt>Tools</dt><dd>Git, GitHub, Linux</dd>
 </dl>
+</div>
 </section>
 
 <section id="languages">
 <h2>Languages and certificates</h2>
+<div class="body">
 <dl class="skills">
 <dt>Languages</dt><dd>Persian (native), English (fluent, IELTS Academic 8.0), German (A1)</dd>
 <dt>Certificates</dt><dd>Machine Learning Specialization, Stanford University and DeepLearning.AI on Coursera: Supervised Machine Learning; Advanced Learning Algorithms</dd>
 </dl>
+</div>
 </section>
 </div>
 

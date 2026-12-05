@@ -1,135 +1,232 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
+<meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Faezeh Salehi Kahrizsangi — AI M.Sc. Student</title>
-<meta name="description" content="M.Sc. student in Artificial Intelligence at BTU Cottbus-Senftenberg. Machine Learning, Computer Vision, Data Science. Open to Werkstudent, internship or HiWi roles.">
+<title>Faezeh Salehi: M.Sc. AI Student in Machine Learning and Computer Vision, Cottbus</title>
+<meta name="description" content="Faezeh Salehi is an M.Sc. Artificial Intelligence student at BTU Cottbus-Senftenberg working in machine learning, computer vision and data science. Open to Werkstudent and HiWi roles.">
+<link rel="canonical" href="https://faz-7.github.io/">
+<meta property="og:type" content="profile">
+<meta property="og:title" content="Faezeh Salehi: M.Sc. AI Student, Machine Learning and Computer Vision">
+<meta property="og:description" content="M.Sc. AI student in Cottbus. Open to Werkstudent and HiWi roles, up to 20 h/week.">
+<meta property="og:url" content="https://faz-7.github.io/">
+<meta name="theme-color" content="#2a3bc4">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E🧠%3C/text%3E%3C/svg%3E">
 <style>
-  :root { --bg:#fafafa; --fg:#1f2328; --muted:#5b6470; --accent:#2457d6; --line:#e3e6ea; }
-  @media (prefers-color-scheme: dark) {
-    :root { --bg:#0f1115; --fg:#e8eaed; --muted:#9aa3af; --accent:#7aa2ff; --line:#262b33; }
-  }
-  * { box-sizing: border-box; }
-  body { margin:0; background:var(--bg); color:var(--fg);
-         font:16px/1.65 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; }
-  main { max-width: 760px; margin: 0 auto; padding: 56px 20px 72px; }
-  h1 { font-size: 2.1rem; margin: 0 0 4px; }
-  h2 { font-size: 1.15rem; text-transform: uppercase; letter-spacing: .08em; color: var(--muted);
-       border-bottom: 1px solid var(--line); padding-bottom: 6px; margin: 44px 0 16px; }
-  h3 { font-size: 1.05rem; margin: 22px 0 2px; }
-  a { color: var(--accent); text-decoration: none; }
-  a:hover { text-decoration: underline; }
-  .tagline { color: var(--muted); margin: 0 0 6px; font-size: 1.05rem; }
-  .meta { color: var(--muted); font-size: .95rem; }
-  .links { display:flex; flex-wrap:wrap; gap:16px; margin-top:14px; }
-  .box { border:1px solid var(--line); border-radius:10px; padding:14px 16px; margin-top:22px; }
-  .box p { margin: 4px 0; }
-  .sub { color: var(--muted); font-size: .93rem; margin: 0 0 6px; }
-  ul { margin: 6px 0 0; padding-left: 20px; }
-  dl { margin: 0; }
-  dt { font-weight: 600; margin-top: 8px; }
-  dd { margin: 0; color: var(--muted); }
-  footer { margin-top: 56px; color: var(--muted); font-size: .9rem; }
+:root{--bg:#f2f6f3;--ink:#14201c;--mute:#53625b;--rule:#cfdad3;--acc:#2a3bc4;--acc-ink:#fff}
+@media (prefers-color-scheme:dark){:root{--bg:#0e1513;--ink:#e7efe9;--mute:#9fb0a7;--rule:#25322d;--acc:#9aabff;--acc-ink:#0e1513}}
+html{color-scheme:light dark;scroll-behavior:smooth}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,"Helvetica Neue",sans-serif}
+.wrap{max-width:46rem;margin:0 auto;padding:0 1.25rem}
+a{color:var(--acc);text-underline-offset:.2em}
+a:focus-visible{outline:2px solid var(--acc);outline-offset:3px;border-radius:2px}
+nav{display:flex;flex-wrap:wrap;gap:1.25rem;padding:1.25rem 0;font-size:.95rem}
+nav a{color:var(--mute);text-decoration:none}
+nav a:hover{color:var(--ink)}
+.hero{padding:3rem 0 2.75rem}
+.status{display:inline-block;margin:0 0 1.5rem;padding:.2rem .8rem;border:1px solid var(--acc);border-radius:99px;color:var(--acc);font-size:.9rem}
+h1{margin:0 0 1rem;font-size:clamp(2.7rem,10vw,4.8rem);line-height:1;letter-spacing:-.04em;font-weight:800}
+.tag{max-width:34rem;margin:0 0 .5rem;font-size:1.3rem;line-height:1.35}
+.where{margin:0 0 1.5rem;color:var(--mute)}
+.links{display:flex;flex-wrap:wrap;gap:.6rem;margin:0 0 2rem;padding:0;list-style:none}
+.btn{display:inline-block;padding:.5rem 1rem;border:1px solid var(--rule);border-radius:6px;color:var(--ink);font-size:.95rem;text-decoration:none}
+.btn:hover{border-color:var(--acc)}
+.btn.main{background:var(--acc);border-color:var(--acc);color:var(--acc-ink)}
+.intro{max-width:38rem;margin:0}
+section{padding:2.5rem 0;border-top:1px solid var(--rule)}
+h2{margin:0 0 1.5rem;font-size:1.9rem;line-height:1.15;letter-spacing:-.02em}
+h3{margin:2.25rem 0 1rem;color:var(--mute);font-size:1.05rem;font-weight:600}
+h2 + h3{margin-top:0}
+.proj{margin:0 0 1.75rem;padding:.1rem 0 .1rem 1.1rem;border-left:3px solid var(--acc)}
+.proj h4{margin:0 0 .15rem;font-size:1.2rem;line-height:1.3}
+.stack{margin:0 0 .6rem;color:var(--mute);font-size:.92rem}
+.proj p{margin:0 0 .6rem}
+.proj .more{margin:0;font-size:.95rem}
+.rows{margin:0;padding:0;list-style:none}
+.rows li{padding:.8rem 0;border-bottom:1px solid var(--rule)}
+.rows li:last-child{border-bottom:0}
+.rows b{display:block}
+.rows span{color:var(--mute);font-size:.92rem}
+.job{display:grid;grid-template-columns:9.5rem 1fr;gap:.25rem 1.5rem;margin:0 0 2rem}
+.when{margin:0;color:var(--mute);font-size:.92rem}
+.role{margin:0;font-size:1.1rem;font-weight:700;line-height:1.35}
+.org{margin:0 0 .5rem;color:var(--mute)}
+.job p{margin:0}
+.job ul{margin:0;padding-left:1.1rem}
+.job li{margin:0 0 .35rem}
+.skills{display:grid;grid-template-columns:9.5rem 1fr;gap:.6rem 1.5rem;margin:0}
+.skills dt{color:var(--mute)}
+.skills dd{margin:0}
+footer{padding:2rem 0 3rem;border-top:1px solid var(--rule);color:var(--mute);font-size:.92rem}
+@media (max-width:36rem){
+.job,.skills{grid-template-columns:1fr}
+.skills{gap:.1rem}
+.skills dd{margin-bottom:.8rem}
+}
 </style>
 </head>
 <body>
-<main>
+<div class="wrap">
+<nav aria-label="Sections">
+<a href="#education">Education</a>
+<a href="#experience">Experience</a>
+<a href="#projects">Projects</a>
+<a href="#skills">Skills</a>
+<a href="#languages">Languages</a>
+</nav>
 
-  <header>
-    <h1>Faezeh Salehi Kahrizsangi</h1>
-    <p class="tagline">M.Sc. Student in Artificial Intelligence — Machine Learning, Computer Vision, Data Science</p>
-    <p class="meta">Cottbus, Germany · BTU Cottbus-Senftenberg</p>
-    <div class="links">
-      <a href="mailto:faezehsalehikahrizsangi@gmail.com">Email</a>
-      <a href="https://github.com/faz-7">GitHub</a>
-      <a href="https://www.linkedin.com/in/faeze-salehi7">LinkedIn</a>
-    </div>
+<header class="hero">
+<p class="status">Open to Werkstudent and HiWi roles, up to 20 h/week</p>
+<h1>Faezeh Salehi</h1>
+<p class="tag">M.Sc. student in Artificial Intelligence: machine learning, computer vision and data science.</p>
+<p class="where">Cottbus, Germany. Open to Berlin and Brandenburg, on-site or hybrid.</p>
+<ul class="links">
+<li><a class="btn main" href="mailto:faezehsalehikahrizsangi@gmail.com">Email me</a></li>
+<li><a class="btn" href="https://github.com/faz-7">GitHub</a></li>
+<li><a class="btn" href="https://www.linkedin.com/in/faeze-salehi7">LinkedIn</a></li>
+<li><a class="btn" href="cv.pdf">Download CV</a></li>
+</ul>
+<p class="intro">I study AI at BTU Cottbus-Senftenberg and hold a B.Sc. in Computer Engineering. I have more than a year of industry experience in industrial optimization, computer vision and backend development. My bachelor’s thesis adapted a Vision Transformer model to estimate personality traits from video, and I’m especially interested in combining AI with neuroscience and psychology.</p>
+</header>
 
-    <div class="box">
-      <p><strong>Availability:</strong> Working student (Werkstudent), part-time internship or HiWi · up to 20 h/week · based in Cottbus, open to Berlin and Brandenburg (on-site or hybrid).</p>
-      <p><strong>Work authorization:</strong> Allowed to work alongside studies (student visa/residence permit), no separate work permit required.</p>
-    </div>
-  </header>
+<section id="education">
+<h2>Education</h2>
 
-  <section>
-    <h2>Profile</h2>
-    <p>I'm an M.Sc. student in Artificial Intelligence at BTU Cottbus-Senftenberg with a B.Sc. in Computer Engineering and over a year of industry experience in industrial optimization, computer vision and backend development. I work hands-on with Python, PyTorch, OpenCV and SQL. My bachelor's thesis was on video-based personality prediction with Vision Transformers. I'm looking for a working-student or part-time internship role in machine learning, computer vision or data science.</p>
-  </section>
+<div class="job">
+<p class="when">Oct 2026 – present</p>
+<div>
+<p class="role">M.Sc. Artificial Intelligence</p>
+<p class="org">Brandenburg University of Technology Cottbus-Senftenberg (BTU), Germany</p>
+</div>
+</div>
 
-  <section>
-    <h2>Education</h2>
-    <h3>M.Sc. Artificial Intelligence</h3>
-    <p class="sub">Brandenburg University of Technology Cottbus-Senftenberg (BTU), Germany · 10/2026 – present</p>
-    <h3>B.Sc. Computer Engineering</h3>
-    <p class="sub">University of Isfahan, Iran · 09/2020 – 02/2025</p>
-    <p>Focus: Machine Learning, NLP, Data Mining, Databases.</p>
-  </section>
+<div class="job">
+<p class="when">Sep 2020 – Feb 2025</p>
+<div>
+<p class="role">B.Sc. Computer Engineering</p>
+<p class="org">University of Isfahan, Iran</p>
+<p>Focus on machine learning, NLP, data mining and databases.</p>
+</div>
+</div>
+</section>
 
-  <section>
-    <h2>Experience</h2>
+<section id="experience">
+<h2>Experience</h2>
 
-    <h3>Data Science Engineer</h3>
-    <p class="sub">Takbon Industrial Systems (industrial planning &amp; optimization software), Isfahan, Iran · 09/2025 – 11/2026</p>
-    <ul>
-      <li>Contributed to a production-planning and optimization system for steel manufacturing: database design and planning logic in C#/.NET and Oracle SQL.</li>
-      <li>Worked with GAMS optimization models for production planning and resource allocation.</li>
-    </ul>
+<div class="job">
+<p class="when">Sep 2025 – Nov 2026</p>
+<div>
+<p class="role">Data Science Engineer</p>
+<p class="org">Takbon Industrial Systems (industrial planning and optimization software), Isfahan, Iran</p>
+<!-- TODO: add one concrete outcome you can share (speed-up, scale, time saved). Do not invent numbers. -->
+<ul>
+<li>Contributed to a production-planning and optimization system for steel manufacturing: database design and planning logic in C#/.NET and Oracle SQL.</li>
+<li>Worked with GAMS optimization models for production planning and resource allocation.</li>
+</ul>
+</div>
+</div>
 
-    <h3>AI Intern, Computer Vision</h3>
-    <p class="sub">HoopadVision, Isfahan, Iran · 07/2023 – 09/2023</p>
-    <ul>
-      <li>Contributed to a license plate detection project: collected and annotated images, preprocessed data, evaluated and improved YOLOv5 models (Python, OpenCV).</li>
-    </ul>
+<div class="job">
+<p class="when">Jul 2023 – Sep 2023</p>
+<div>
+<p class="role">AI Intern, Computer Vision</p>
+<p class="org">HoopadVision, Isfahan, Iran</p>
+<ul>
+<li>Contributed to a license plate detection project: collected and annotated images, preprocessed data, and evaluated and improved YOLOv5 models with Python and OpenCV.</li>
+</ul>
+</div>
+</div>
 
-    <h3>Python/Django Developer Trainee</h3>
-    <p class="sub">Maktab Sharif Bootcamp, Tehran, Iran · 08/2022 – 03/2023</p>
-    <ul>
-      <li>Developed a full-featured e-commerce web application (Python, Django REST Framework, PostgreSQL, MongoDB, Git, Linux).</li>
-    </ul>
-  </section>
+<div class="job">
+<p class="when">Aug 2022 – Mar 2023</p>
+<div>
+<p class="role">Python/Django Developer Trainee</p>
+<p class="org">Maktab Sharif Bootcamp, Tehran, Iran</p>
+<ul>
+<li>Developed a full-featured e-commerce web application with Python, Django REST Framework, PostgreSQL, MongoDB, Git and Linux.</li>
+</ul>
+</div>
+</div>
+</section>
 
-  <section>
-    <h2>Projects</h2>
+<section id="projects">
+<h2>Projects</h2>
 
-    <h3><a href="https://github.com/faz-7/Personality-Traits-Recognition">Personality Traits Recognition from Video</a></h3>
-    <p class="sub">Bachelor's thesis · Python, PyTorch</p>
-    <p>Predicted Big Five personality traits from short facial videos (ChaLearn First Impressions) with an S2D-based Vision Transformer that fuses video frames and facial landmarks.</p>
+<h3>Computer vision and affective computing</h3>
 
-    <h3><a href="https://github.com/faz-7/NLP-RNN-Sentiment-Analysis">Sentiment Analysis with RNNs</a></h3>
-    <p class="sub">Python, TensorFlow/Keras</p>
-    <p>Classified Twitter sentiment with text preprocessing, pre-trained Word2Vec embeddings and an RNN model.</p>
+<article class="proj">
+<h4>Personality Traits Recognition from Video</h4>
+<p class="stack">B.Sc. thesis, team of two. Python, PyTorch, Vision Transformer.</p>
+<p>We adapted the S2D architecture (Chen et al., 2024), built for facial-expression recognition, to regress Big Five personality traits from short ChaLearn First Impressions videos by fusing video frames with facial landmarks. Our supervisor’s research group provided the pre-extracted frames and landmarks. I co-developed the data pipeline and model components, set up and debugged experiments, and contributed evaluation scripts, analysis and documentation.</p>
+<!-- TODO: fill in the numbers from project_report.pdf, then delete the hidden attribute -->
+<p hidden>Result: add the CCC and MAE from the project report.</p>
+<p class="more"><a href="https://github.com/faz-7/Personality-Traits-Recognition">My fork</a> and the <a href="https://github.com/atefeh-alimohammadi/Personality-Traits-Recognition">original repository</a>, built with Atefeh Alimohammadi.</p>
+</article>
 
-    <h3><a href="https://github.com/faz-7/NLP-Word-Prediction">Persian Next-Word Prediction</a></h3>
-    <p class="sub">Python, Hazm, NLTK</p>
-    <p>Built n-gram language models for next-word prediction, evaluated with perplexity.</p>
+<article class="proj">
+<h4>Big Five Personality Prediction from Audio</h4>
+<p class="stack">Python, PyTorch, VGGish.</p>
+<p>Extracted audio from the ChaLearn First Impressions Tiny subset (100 clips), converted it to VGGish embeddings and trained a VGG-style network with a five-value sigmoid output. Evaluated with MAE, R², CCC and Pearson correlation, with a regression-to-the-mean check and SHAP for interpretability.</p>
+<!-- TODO: add your results, then delete the hidden attribute -->
+<p hidden>Result: add MAE and CCC from the notebook.</p>
+<p class="more"><a href="https://github.com/faz-7/VGG-Personality-Prediction">View on GitHub</a></p>
+</article>
 
-    <p class="meta">More on <a href="https://github.com/faz-7?tab=repositories">GitHub</a>.</p>
-  </section>
+<h3>Data and backend engineering</h3>
 
-  <section>
-    <h2>Skills</h2>
-    <dl>
-      <dt>Programming</dt><dd>Python, C#, Java, C++, SQL, JavaScript</dd>
-      <dt>ML / AI</dt><dd>Deep Learning, Computer Vision, NLP · PyTorch, TensorFlow/Keras, OpenCV, YOLOv5</dd>
-      <dt>Data &amp; Backend</dt><dd>Oracle SQL, PostgreSQL, MongoDB, .NET, Django/DRF, GAMS (optimization)</dd>
-      <dt>Tools</dt><dd>Git/GitHub, Docker, Linux</dd>
-    </dl>
-  </section>
+<article class="proj">
+<h4>Online Shop</h4>
+<p class="stack">Python 3.10, Django 4.1.</p>
+<!-- TODO: if this is your Maktab Sharif project, add DRF, PostgreSQL and MongoDB to the stack line -->
+<p>An e-commerce web app where customers browse the catalogue, collect products in a cart and place an order at checkout. The repository includes an ER diagram and a template-flow diagram next to the code.</p>
+<p class="more"><a href="https://github.com/faz-7/Online-Shop">View on GitHub</a></p>
+</article>
 
-  <section>
-    <h2>Languages &amp; Certificates</h2>
-    <dl>
-      <dt>Languages</dt><dd>Persian (native) · English (fluent, IELTS Academic 8.0) · German (A1)</dd>
-      <dt>Certificates</dt><dd>Machine Learning Specialization (Stanford University &amp; DeepLearning.AI, Coursera): Supervised Machine Learning; Advanced Learning Algorithms</dd>
-    </dl>
-  </section>
+<ul class="rows">
+<li><b><a href="https://github.com/faz-7/sql-lab-project">SQL lab project</a></b>
+Medical database for doctors, patients, prescriptions and medicines, with schema scripts and complex queries using filtering, grouping and subqueries, plus a small Django CRUD interface. <span>SQL, Django, SQLite.</span></li>
+</ul>
 
-  <footer>
-    Cottbus, Germany · <a href="mailto:faezehsalehikahrizsangi@gmail.com">faezehsalehikahrizsangi@gmail.com</a> ·
-    <a href="https://github.com/faz-7">GitHub</a> · <a href="https://www.linkedin.com/in/faeze-salehi7">LinkedIn</a>
-  </footer>
+<h3>NLP and recommender systems (course projects)</h3>
 
-</main>
+<ul class="rows">
+<li><b><a href="https://github.com/faz-7/NLP-RNN-Sentiment-Analysis">Sentiment analysis with RNNs</a></b>
+Twitter sentiment classification on Sentiment140: text cleaning, lemmatization, pre-trained Word2Vec embeddings and a simple RNN. <span>Python, TensorFlow/Keras.</span></li>
+<li><b><a href="https://github.com/faz-7/ML-Projects-Movie-Recommendation">Movie recommendation</a></b>
+Neural collaborative filtering with embedding layers on MovieLens 100K, evaluated with Recall@10. <span>Python, TensorFlow/Keras.</span></li>
+<li><b>Persian next-word prediction and POS tagging</b>
+N-gram language models evaluated with perplexity, plus part-of-speech tagging for Persian text. <span>Python, Hazm, NLTK.</span></li>
+</ul>
+</section>
+
+<section id="skills">
+<h2>Skills</h2>
+<dl class="skills">
+<dt>Programming</dt><dd>Python, C#, Java, C++, SQL, JavaScript</dd>
+<dt>Machine learning</dt><dd>Deep learning, computer vision and NLP with PyTorch, TensorFlow/Keras, OpenCV and YOLOv5</dd>
+<dt>Data and backend</dt><dd>Oracle SQL, PostgreSQL, MongoDB, .NET, Django and Django REST Framework</dd>
+<dt>Optimization</dt><dd>GAMS</dd>
+<dt>Tools</dt><dd>Git, GitHub, Linux</dd>
+</dl>
+</section>
+
+<section id="languages">
+<h2>Languages and certificates</h2>
+<dl class="skills">
+<dt>Languages</dt><dd>Persian (native), English (fluent, IELTS Academic 8.0), German (A1)</dd>
+<dt>Certificates</dt><dd>Machine Learning Specialization, Stanford University and DeepLearning.AI on Coursera: Supervised Machine Learning; Advanced Learning Algorithms</dd>
+</dl>
+</section>
+</div>
+
+<footer>
+<div class="wrap">
+Faezeh Salehi, Cottbus, Germany.
+<a href="mailto:faezehsalehikahrizsangi@gmail.com">Email</a>,
+<a href="https://github.com/faz-7">GitHub</a>,
+<a href="https://www.linkedin.com/in/faeze-salehi7">LinkedIn</a>.
+</div>
+</footer>
 </body>
 </html>
